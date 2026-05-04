@@ -130,8 +130,10 @@ namespace StudentManagementSystem
         static void AddStudentDialog()
         {
             try
-            {
+            { 
+
                 Console.Write("ПІБ: "); string name = Console.ReadLine()!;
+
                 Console.Write("Дата народження (рррр-мм-дд): "); DateTime dob = DateTime.Parse(Console.ReadLine()!);
                 Console.Write("Номер заліковки (8 цифр): "); string rbn = Console.ReadLine()!;
                 Console.Write("Email: "); string email = Console.ReadLine()!;
